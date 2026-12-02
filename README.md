@@ -1,4 +1,4 @@
-# IHK-Projekt-KI-Integrationsmanager
+# Lerneinheit 07
 
 ## 1. Kurzbeschreibung
 
